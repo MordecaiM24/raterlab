@@ -1,0 +1,12 @@
+Rule for Coding Emotional Support 
+
+Data: Facebook Comments to Breast Cancer Survivor Stories posted by non-profit organizations worldwide. 
+
+Original rule: 
+How much does the text show the user's emotional support, such as encouraging words, prayers, blessing, concern, sympathy for cancer survivors? Output a number from 1 to 3, where 3 is a high level of emotional support, 2 means a moderate level, and 1 means a low level.
+	Example texts and output:
+	"This is such an inspiring journey! Your strength and resilience inspire us all, and we're here to support you every step of the way." (output: 3)
+	"I'm sooooo sorry. Prayers are with you as you go through this journey again. I wish you the best & hope you beat this cancer again." (output: 3) 
+	"Sending prayers." (output: 2)
+	"Getting well soon." (output: 2)
+	"Cancer is dangerous." (output:1)

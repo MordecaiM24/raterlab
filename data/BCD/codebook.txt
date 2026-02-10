@@ -1,0 +1,41 @@
+Codebook Draft
+
+●	Primary Topic of the post (primary_topic) (evaluated based on the original post; choose one) 
+o	Product-oriented
+1.	Specific product info (e.g., new product info, product characteristics, how to apply the product, food recipes)
+2.	Promotion (e.g., giveaway, win gift cards), sharing advertisement episodes, sales data 
+o	Company-oriented
+3.	Company’s (CEO and internal publics’) business activities (manufacture, innovations, recruit, conference, merge, win a prize, history, volunteering activities not related to the CSR initiative). 
+4.	Company’s CSR initiatives, programs (including introduce the target group of the initiative/program) 
+5.	Statement of missions, visions, and goals. 
+o	Relationship-oriented 
+6.	Sharing external publics’ stories (a customer’s family/life, a B2B user’s career story).
+7.	Greetings, emotion expression, motto, thank publics.
+8.	Sharing information about a cause/initiative that does NOT belong to the company (e.g., “This is the water conversation day. What do you do to save some water?)
+o	General
+9.	General/industrial information in the company’s field
+o	10. Others, specify______ 
+
+
+Dialogue (evaluated based on both the original post and comments/replies to the post)
+●	Organization of turn-taking (i.e., how organizations stimulate the participation of digital publics in discussions and show organizational commitment in answering their comments)
+
+1.	Participant access and inclusion: Usage of direct or indirect requests in initial post/tweets (1 present, 0 not present). The organization calls on the publics and request something (Give us your opinions). Examine both the original text and the hashtag (e.g., #RubysevenLovers #WeHKBUCOMS)
+
+a.	Call on the publics OR request something: dl_1a_acce_or_incl (1 present, 0 not present)
+b.	Call on the publics and request something: dl_1b_both (1 present, 0 not present)
+
+2.	Level of personalization of replies + post (dl_2_personal): Presence of digital publics’ names in organizational replies and the original post (e.g. @+name or name) (1 present, 0 not present)
+
+3.	* Level of conversational storytelling (dl_3_storytell) (company’s replies to self, the original post): Presence of additional relevant and meaningful information even without direct solicitation by digital publics (1 present, 0 not present).  
+
+●	Sequencing of conversation (i.e., how organizations communicatively handle their conversations to satisfy digital publics’ informational needs)
+4.	*Order first/second part (dl_4_sequence): Presence of sequentially organized answers (question/answers; request/promise; inform/acknowledgement) (1 present, 0 not present)
+
+5.	*Level of behavioral diffusiveness (dl_5_diffusion): Citation of others’ opinions in organizational replies by using the symbol (@ or link) (1 present, 0 not present)
+
+●	Role of repair strategies and procedures (i.e., how organizations resolve problems that may emerge in online conversations)
+
+6.	Type of communicative conventions (dl_6_convention): Presence of specific genre conventions in organizational original post and replies, such as the use of greetings, and different markers such as thanking digital publics or indicating excuses (1 present, 0 not present)
+
+7.	*Level of informative richness (dl_7_richness) (in the company’s replies to publics’ comments): Presence of additional meaningful and useful information or external resources such as links or files (1 present, 0 not present)

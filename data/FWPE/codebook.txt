@@ -1,0 +1,119 @@
+
+Original Codebook of Multiple Discrete Emotions (2019)
+
+Negative Emotions:
+1.	Anger
+●	The tweet shows anger. 
+●	According to the tweet, a person or organization should be blamed for the consequences. 
+●	According to the tweet, someone should be accountable for the consequences. 
+
+e.g., “Bitch if I was hurricane Irma, I'll destroy that house and the man who owns it ONLY” . 
+e.g., “The CEO should be held accountable and step out of his office!!!”
+“WE WANT ANSWER Has those who are responsible for the #FlintMichigan murders and poisoning been issued the death penalty?  #water #cleanwater.”
+“THIS is how the #KochBrothers are stealing land for #Fracking. Stealing the mineral rights...so corrupt.”
+“Hmm..What happened to all the fear mongering about the #ZikaVirus?! What a total SCAM! Bunch of fraud scientists paid to spread false rumors”
+
+2.	Sorrow
+●	In the tweet, one feels sad. 
+●	The tweet shows grief.  
+●	The tweet describes loss that cannot be restored. 
+
+e.g., “Watching Flint Town on Netflix....it’s so heartbreaking. 98 officers to 100,000 people. Poison drinking water. Poverty and crime as far as the eye can see.”
+
+“Chipotle being closed in WA and OR due to E. Coli cases is a tragedy. A horrendous tragedy.”
+
+3.	Fear
+●	The tweet shows fear. 
+●	The author of the tweet is scared.
+●	The tweet describes one’s tendency to avoid a likely threat. 
+
+e.g., “What happened in Flint is horrific. I've read many stories.”
+
+“I want some chipotle so bad but that E. Coli outbreak got me scared of.”
+
+
+4.	Worry 
+●	The tweet shows anxiety.
+●	In the tweet, one is worried.   
+●	In the tweet, uncertainty disables one from decision making. 
+
+e.g., “@WellsFargo this is very upsetting. I can't believe your company would act so foolishly and without care for your customers.”
+
+“This whole Chipotle and E Coli shut down got me so fucked up.”
+
+
+Positive Emotions:
+5. Happiness/Satisfaction
+●	The tweet shows happiness. 
+●	The tweet shows satisfaction.
+●	In the tweet, one is satisfied with a (potential) positive outcome.
+e.g., “Thank you to all of our followers that supported @HurleyMedical and @LittleMissFlint yesterday!  This is a great win!”
+
+“WOOT WOOT #WaterIsLife #HelpFlint”
+“Great news for one's #tropical #travel interest! Zika Fears Fading, Renewed Interest in Caribbean and Mexico.”
+
+6. Hope
+●	In the tweet, one feels hopeful. 
+●	The tweet shows optimism.  
+●	The tweet expresses a wish for relief from a negative situation in the future.
+
+e.g., “Good luck!! Would love to go do one here soon. Hopefully Irma doesn't destroy the ones down in South FL.”
+“No Yellow Fever. No Chikingunya. No Dengue. No Zika. And nope to a dozen other tests.”
+
+7. Empathy
+●	The tweet shows an altruistic concern for other’s suffering. 
+●	In the tweet, one wants to help those in need. 
+
+e.g., “Be safe, be smart, stay well, my Florida friends. Take care of one another and please...don't forget your pets.”
+“Help me bring #FlintKids to see #BlackPanther and have some fun because all kids deserve fun #BlackPantherChallenge.”
+
+8. Gratefulness
+●	The author of the tweet feels grateful.
+●	In the tweet, one feels thankful. 
+●	The tweet describes one’s reaction to reciprocate toward someone who offers help. 
+
+e.g., “Thank you all for your well wishes during #HurricaneIrma. Grateful to enjoy a day like today.”
+“I'm #thankful that I have clean water that is safe to drink this year.”
+
+
+Neutral
+
+9. Surprise
+●	In the tweet, one is surprised. 
+●	The tweet involves an unexpected outcome. 
+●	The outcome is different from one’s anticipation. 
+
+e.g., “I still can't believe I failed #Irma's forecast yesterday morning. Well, it's better to under-do the intensity than be over the top.”
+“But the fact that the current CEO should have known about illegal activity is shocking.”
+
+10. Sarcasm
+●	The author of the tweet is sarcastic. 
+●	The tweet contains sarcasm.
+●	One uses words in opposite of what they mean to make fun of someone. 
+
+e.g., “Wrong storm genius. Irma didn't hit Beaumont Texas.”
+“Great they are giving the money they stole from back the company that stole it.”
+“... thanks Wells Fargo, I was close to switching to a new bank... Thanks for taking customers #1 instead of sales goals.”
+“I'm so happy our president is living up to his campaign promise to make America great again. Now that field test in Flint, Michigan have proven success we can take the poison water plan nation wide.”
+“so the day after I eat Chipolte, E. coli is now in WNY's chipotle. great! this is just awesome!!!”
+
+Other
+
+11. Disappoint
+●	The author of the tweet is frustrated.
+●	In the tweet, one is disappointed (any emotional cue should be present). 
+●	The tweet describes unsatisfaction due to the failure to achieve the expectation. 
+
+“Came to Chipotle and it was no line and it's empty in here. Y'all not loyal. y'all let a little E.Coli outbreak scare y'all off smhhhh.”
+
+
+12. Pride
+●	The tweet shows prides. 
+●	The author of the tweet is proud of something positive. 
+●	The worth of an identity is confirmed or enhanced. 
+
+e.g., “We live on the wonderful land of the free and the brave.”
+“Dear hurricane Irma, you may have tried to destroy Florida but we will survive thanks to people like this that will keep selling cold beer.”
+“I stand strong, un-afraid & united with the citizens of #Manchester & #England today & always!”
+
+99. Other or N.A.

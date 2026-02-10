@@ -1,0 +1,22 @@
+Codebook for Coders (July 1, 2021)
+
+Narrative Elements in Facebook Posts by Breast Cancer Organizations
+
+●	Narrative Event(s) related to breast cancer (plot)
+[Code the occurrences of all events in the post, such as “3”, “2,4”, or “2,4,5”]
+1.	Prevention
+2.	Detection and/or diagnosis
+3.	Treatment 
+o	Receiving treatment (e.g., getting the IV chemo, lying in the hospital bed)
+o	Treatment effects (e.g., bald head, flat chest, wearing a head wrap)
+o	Treatment milestone or completion (e.g., ringing the chemo bell, showing radiation therapy completion certificate).
+4.	Survivorship - includes complete remission/cancer free; recurrence; a second cancer; and death. 
+5.	Fundraising, any prosocial or philanthropic activities
+
+●	Narrator perspective (narrator_perspective) (evaluated based on the original post; choose one)
+[Narrator is the person telling the story. When coding, prioritize a perspective that is NOT the breast cancer organization.] 
+1. Breast cancer survivor 
+2. Breast cancer survivor’s family or friends
+3. Mixed (i.e., survivor + family or friends)
+4. Journalists/news media 
+5. Breast cancer organization

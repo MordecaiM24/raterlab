@@ -1,0 +1,1 @@
+The original codebook is missing, but sentiment annotation is a well-established task with similar operationalizations across different disciplines. In this context, positive means positive sentiment of users toward the issue/company, neutral means neutral sentiment of users toward the issue/company, and negative means negative sentiment of users toward the issue/company.
