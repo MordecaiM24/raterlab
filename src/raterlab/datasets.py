@@ -100,8 +100,9 @@ _SPECS = [
     # dataset, attr, title, level, domain, annotator cols pattern, gold col
     ("CES", "ES", "Emotional support (1=low..3=high)", "ordinal", ["1", "2", "3"],
      ["ES(A1)", "ES(A2)", "ES(A3)", "ES(A4)"], None),
-    ("BCD", "PT", "Primary topic of post (1-10)", "nominal",
-     [str(i) for i in range(0, 11)], ["PT(A1)", "PT(A2)", "PT(A3)"], None),
+    # human data uses 0-9 with 0 = others/not applicable (no 10 observed)
+    ("BCD", "PT", "Primary topic of post (0-9)", "nominal",
+     [str(i) for i in range(0, 10)], ["PT(A1)", "PT(A2)", "PT(A3)"], None),
     ("BCD", "D", "Dialogue codes (set of 1-7)", "multilabel",
      [str(i) for i in range(1, 8)], ["D(A1)", "D(A2)", "D(A3)"], None),
     ("CN", "NES", "Narrative events (set of 1-5)", "multilabel",

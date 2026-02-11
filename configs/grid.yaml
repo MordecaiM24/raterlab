@@ -1,0 +1,9 @@
+data_dir: data
+run_dir: runs/main
+batch_size: 10
+concurrency: 8
+personas: [neutral, sociologist, terse]
+models:
+  - { backend: codex, model: gpt-5.5 }
+  - { backend: cursor, model: composer-2.5 }
+  - { backend: claude, model: sonnet }
