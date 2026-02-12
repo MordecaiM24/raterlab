@@ -55,8 +55,11 @@ class Response:
 
 
 def _run(cmd: list[str], timeout: int, cwd: str) -> str:
+    # stdin must be closed: codex exec (and possibly others) reads a non-tty
+    # stdin to EOF as piped input and blocks forever on an open handle
     proc = subprocess.run(
-        cmd, capture_output=True, text=True, timeout=timeout, cwd=cwd
+        cmd, capture_output=True, text=True, timeout=timeout, cwd=cwd,
+        stdin=subprocess.DEVNULL,
     )
     if proc.returncode != 0:
         raise GateError(

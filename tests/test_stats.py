@@ -3,7 +3,7 @@
 - nominal/ordinal/interval alpha vs the ``krippendorff`` PyPI package
   (Castro's implementation of Krippendorff 2011), including missing data
 - MASI alpha vs ``nltk.metrics.AnnotationTask`` with ``masi_distance``
-- the worked nominal example from Krippendorff (2011), alpha = 0.691
+- a hand-computed toy example (full arithmetic in the comment above TOY)
 """
 
 import math
@@ -126,3 +126,24 @@ def test_pairwise_agreement():
     m = pairwise_agreement_matrix(data, "nominal")
     assert m[("a", "b")] == pytest.approx(2 / 3)
     assert m[("b", "c")] == pytest.approx(2 / 4)
+
+
+def test_cross_alpha_reduces_to_two_rater_alpha():
+    from raterlab.stats import cross_alpha
+
+    rng = random.Random(9)
+    a = [[rng.choice([1, 2, 3]) for _ in range(40)]]
+    b = [[rng.choice([1, 2, 3]) for _ in range(40)]]
+    ref = krippendorff_alpha([a[0], b[0]], "nominal").alpha
+    got = cross_alpha(a, b, "nominal", n_boot=0).alpha
+    assert got == pytest.approx(ref, abs=1e-12)
+
+
+def test_cross_alpha_detects_cross_group_disagreement():
+    from raterlab.stats import cross_alpha
+
+    # two groups internally consistent but systematically different
+    a = [[1, 1, 2, 2] * 10, [1, 1, 2, 2] * 10]
+    b = [[2, 2, 1, 1] * 10, [2, 2, 1, 1] * 10]
+    res = cross_alpha(a, b, "nominal", n_boot=200)
+    assert res.alpha < 0

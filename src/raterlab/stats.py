@@ -184,6 +184,86 @@ def bootstrap_alpha(
     return res
 
 
+# ----------------------------------------------------- cross-group alpha
+
+def _cross_units(
+    data_a: list[list[Value | None]],
+    data_b: list[list[Value | None]],
+) -> list[tuple[list[Value], list[Value]]]:
+    n_items = len(data_a[0]) if data_a else 0
+    units = []
+    for u in range(n_items):
+        va = [row[u] for row in data_a if row[u] is not None]
+        vb = [row[u] for row in data_b if row[u] is not None]
+        if va and vb:
+            units.append((va, vb))
+    return units
+
+
+def _cross_alpha_from_units(units, level: str) -> float:
+    if not units:
+        return float("nan")
+    pooled = [va + vb for va, vb in units]
+    delta = _delta_fn(level, pooled)
+    # observed: mean distance over cross-group pairs
+    num = den = 0.0
+    for va, vb in units:
+        for x in va:
+            for y in vb:
+                num += delta(x, y)
+                den += 1
+    d_o = num / den
+    # expected: combined-pool coincidence marginals, as in pooled alpha
+    values: dict[Value, float] = {}
+    for vals in pooled:
+        for v in vals:
+            values[v] = values.get(v, 0) + 1
+    n = sum(values.values())
+    vlist = list(values)
+    d_e = 0.0
+    for i, c in enumerate(vlist):
+        for k in vlist[i + 1:]:
+            d_e += values[c] * values[k] * delta(c, k)
+    d_e = 2 * d_e / (n * (n - 1))
+    if d_e == 0:
+        return 1.0 if d_o == 0 else float("nan")
+    return 1.0 - d_o / d_e
+
+
+def cross_alpha(
+    data_a: list[list[Value | None]],
+    data_b: list[list[Value | None]],
+    level: str = "nominal",
+    n_boot: int = 1000,
+    seed: int = 7,
+    ci: float = 0.95,
+) -> AlphaResult:
+    """Alpha-style agreement between two rater groups (e.g. humans vs models).
+
+    Observed disagreement is averaged over cross-group pairs only; expected
+    disagreement uses the combined pool's coincidence marginals (the same
+    chance baseline pooled alpha would use). With one rater per group this
+    reduces exactly to 2-rater Krippendorff alpha.
+    """
+    units = _cross_units(data_a, data_b)
+    n_items = len(data_a[0]) if data_a else 0
+    res = AlphaResult(_cross_alpha_from_units(units, level), n_items, len(units))
+    if len(units) >= 3 and not math.isnan(res.alpha) and n_boot:
+        rng = random.Random(seed)
+        stats = []
+        n = len(units)
+        for _ in range(n_boot):
+            sample = [units[rng.randrange(n)] for _ in range(n)]
+            a = _cross_alpha_from_units(sample, level)
+            if not math.isnan(a):
+                stats.append(a)
+        stats.sort()
+        lo_q = (1 - ci) / 2
+        res.ci_low = stats[int(lo_q * len(stats))]
+        res.ci_high = stats[min(len(stats) - 1, int((1 - lo_q) * len(stats)))]
+    return res
+
+
 # ------------------------------------------------------- pairwise agreement
 
 def pairwise_agreement_matrix(
