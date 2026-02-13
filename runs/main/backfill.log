@@ -1,0 +1,55 @@
+1 raters x 8 attributes (615 items per rater)
+[1/8] sonnet/neutral x CES.ES: 39/39 rated
+[2/8] sonnet/neutral x EXP.SENT: 20/20 rated
+[3/8] sonnet/neutral x BCD.PT: 44/44 rated
+[4/8] sonnet/neutral x CN.NP: 60/60 rated
+[5/8] sonnet/neutral x CN.NES: 60/60 rated
+[6/8] sonnet/neutral x FWPE.EMO: 100/100 rated
+[7/8] sonnet/neutral x PIS.SENT: 200/200 rated
+[8/8] sonnet/neutral x BCD.D: 92/92 rated
+wrote 615 ratings -> runs/main/ratings.jsonl
+cost meter: {
+  "claude/sonnet": {
+    "calls": 63,
+    "cached": 61,
+    "input_tokens": 50102,
+    "output_tokens": 1931
+  }
+}
+1 raters x 8 attributes (615 items per rater)
+[1/8] sonnet/sociologist x EXP.SENT: 20/20 rated
+[2/8] sonnet/sociologist x CES.ES: 39/39 rated
+[3/8] sonnet/sociologist x BCD.PT: 44/44 rated
+[4/8] sonnet/sociologist x CN.NES: 60/60 rated
+[5/8] sonnet/sociologist x CN.NP: 60/60 rated
+[6/8] sonnet/sociologist x PIS.SENT: 200/200 rated
+[7/8] sonnet/sociologist x FWPE.EMO: 100/100 rated
+[8/8] sonnet/sociologist x BCD.D: 92/92 rated
+wrote 615 ratings -> runs/main/ratings.jsonl
+cost meter: {
+  "claude/sonnet": {
+    "calls": 63,
+    "cached": 27,
+    "input_tokens": 1014597,
+    "output_tokens": 20171
+  }
+}
+1 raters x 8 attributes (615 items per rater)
+[1/8] sonnet/terse x CES.ES: 39/39 rated
+[2/8] sonnet/terse x EXP.SENT: 20/20 rated
+[3/8] sonnet/terse x BCD.PT: 44/44 rated
+[4/8] sonnet/terse x CN.NP: 60/60 rated
+[5/8] sonnet/terse x CN.NES: 60/60 rated
+[6/8] sonnet/terse x PIS.SENT: 200/200 rated
+[7/8] sonnet/terse x FWPE.EMO: 100/100 rated
+[8/8] sonnet/terse x BCD.D: 92/92 rated
+wrote 615 ratings -> runs/main/ratings.jsonl
+cost meter: {
+  "claude/sonnet": {
+    "calls": 63,
+    "cached": 3,
+    "input_tokens": 1604971,
+    "output_tokens": 27115
+  }
+}
+SONNET-BACKFILL-DONE

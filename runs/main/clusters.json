@@ -1,0 +1,240 @@
+[
+  {
+    "cluster": 3,
+    "size": 43,
+    "top_terms": [
+      "post",
+      "make",
+      "like",
+      "note",
+      "business",
+      "free"
+    ],
+    "attrs": [
+      "BCD.D",
+      "BCD.PT",
+      "CES.ES",
+      "EXP.SENT",
+      "FWPE.EMO",
+      "PIS.SENT"
+    ],
+    "exemplars": [
+      {
+        "attr": "CES.ES",
+        "id": "CES-028",
+        "text": "Fly free beautiful lady \uf8ff\u00fc\u00f2\u00f2",
+        "model_split": 0.0,
+        "human_model_dist": 1.0
+      },
+      {
+        "attr": "BCD.PT",
+        "id": "BCD-021",
+        "text": "Post: You made it through the week, now celebrate with a sweet treat!",
+        "model_split": 0.0,
+        "human_model_dist": 1.0
+      },
+      {
+        "attr": "BCD.PT",
+        "id": "BCD-060",
+        "text": "Post: Find the perfect intersection between your brand and your influencer\u201a\u00c4\u00f4s content .",
+        "model_split": 0.389,
+        "human_model_dist": 1.0
+      }
+    ]
+  },
+  {
+    "cluster": 0,
+    "size": 26,
+    "top_terms": [
+      "flintwatercrisis",
+      "flint",
+      "water",
+      "crisis",
+      "com",
+      "children"
+    ],
+    "attrs": [
+      "BCD.D",
+      "BCD.PT",
+      "FWPE.EMO"
+    ],
+    "exemplars": [
+      {
+        "attr": "BCD.PT",
+        "id": "BCD-065",
+        "text": "Comment: Check out the Ne\u221a\u00d8cy store here: https://www.neicyshop.com/",
+        "model_split": 0.389,
+        "human_model_dist": 1.0
+      },
+      {
+        "attr": "FWPE.EMO",
+        "id": "FWPE-012",
+        "text": "@LittleMissFlint HAPPY BIRTHDAY, SWEETIE! You are an inspiration to millions. And you never let us forget! #FlintWaterCrisis #FlintWater",
+        "model_split": 0.321,
+        "human_model_dist": 1.0
+      },
+      {
+        "attr": "FWPE.EMO",
+        "id": "FWPE-026",
+        "text": "our babies  in flint deserve better. They deserve love. #flintstone #flintproud #FlintWaterCrisis",
+        "model_split": 0.37,
+        "human_model_dist": 1.0
+      }
+    ]
+  },
+  {
+    "cluster": 2,
+    "size": 24,
+    "top_terms": [
+      "avon",
+      "comment",
+      "color",
+      "use",
+      "shop",
+      "love"
+    ],
+    "attrs": [
+      "BCD.D",
+      "PIS.SENT"
+    ],
+    "exemplars": [
+      {
+        "attr": "BCD.D",
+        "id": "BCD-000",
+        "text": "Post: No more fake eyelashes, period. After 8 weeks of using our Anew Clinical Unlimited Lashes serum, 84% of women agreed that lashes looked LONGER & FULLER.\uf8ff\u00fc\u00f2\u2264  Shop Avon Unlimited Love today by contacting your Avon Representative: https://goo.gl/5F2eeT!",
+        "model_split": 0.598,
+        "human_model_dist": 1.0
+      },
+      {
+        "attr": "BCD.D",
+        "id": "BCD-001",
+        "text": "Comment: There are other products that are made for your eyelashes but they are known to change the color of your pupils. Does this product do the same or does anyone know",
+        "model_split": 0.0,
+        "human_model_dist": 1.0
+      },
+      {
+        "attr": "BCD.D",
+        "id": "BCD-004",
+        "text": "Comment: What did you use for brows?",
+        "model_split": 0.0,
+        "human_model_dist": 1.0
+      }
+    ]
+  },
+  {
+    "cluster": 4,
+    "size": 24,
+    "top_terms": [
+      "comment",
+      "available",
+      "shopify",
+      "share",
+      "ones",
+      "hi"
+    ],
+    "attrs": [
+      "BCD.D"
+    ],
+    "exemplars": [
+      {
+        "attr": "BCD.D",
+        "id": "BCD-008",
+        "text": "Comment: Love the sparkles in the eyeshadow! Beautiful! \uf8ff\u00fc\u00f2\u00e7",
+        "model_split": 0.0,
+        "human_model_dist": 1.0
+      },
+      {
+        "attr": "BCD.D",
+        "id": "BCD-010",
+        "text": "Comment: Brows?",
+        "model_split": 0.0,
+        "human_model_dist": 1.0
+      },
+      {
+        "attr": "BCD.D",
+        "id": "BCD-013",
+        "text": "Comment: What colors are the browner ones??",
+        "model_split": 0.0,
+        "human_model_dist": 1.0
+      }
+    ]
+  },
+  {
+    "cluster": 1,
+    "size": 7,
+    "top_terms": [
+      "cancer",
+      "breast",
+      "http",
+      "metastatic",
+      "powerful",
+      "opens"
+    ],
+    "attrs": [
+      "CES.ES",
+      "CN.NES",
+      "CN.NP"
+    ],
+    "exemplars": [
+      {
+        "attr": "CES.ES",
+        "id": "CES-038",
+        "text": "Next Tuesday i am having a mastectomy for grade 3 breast cancer...no reconstruction.\n ... absolutely terrified....bu\n t i have no choice.... SO LETS DO THIS \uf8ff\u00fc\u00ed\u00f1\uf8ff\u00fc\u00ed\u00f1",
+        "model_split": 0.556,
+        "human_model_dist": 1.0
+      },
+      {
+        "attr": "CN.NES",
+        "id": "CN-023",
+        "text": "It's #unacceptable that Olivia Newton-John and so many others are living with metastatic breast cancer. Watch as she opens up about her reality in such a positive way on CBS Sunday Morning!",
+        "model_split": 0.0,
+        "human_model_dist": 1.0
+      },
+      {
+        "attr": "CN.NES",
+        "id": "CN-033",
+        "text": "When breast cancer became personal, Julie was driven to create her very own \u201cBiggest Pink Breakfast\u201d event \u2013 and grow it every year. This October, it became her biggest backyard event ever \u2013 raising over $12,000 for life-changing breast cancer research. You too can host an event to raise funds for the next breast cancer breakthrough. Take action your way and register today. http://nbcf.org.au/fundraise #ZeroHero",
+        "model_split": 0.0,
+        "human_model_dist": 1.0
+      }
+    ]
+  },
+  {
+    "cluster": 5,
+    "size": 5,
+    "top_terms": [
+      "live",
+      "comment",
+      "craving",
+      "biggest",
+      "product",
+      "help"
+    ],
+    "attrs": [
+      "BCD.D"
+    ],
+    "exemplars": [
+      {
+        "attr": "BCD.D",
+        "id": "BCD-025",
+        "text": "Comment: But I live in Australia",
+        "model_split": 0.0,
+        "human_model_dist": 1.0
+      },
+      {
+        "attr": "BCD.D",
+        "id": "BCD-033",
+        "text": "Comment: i live in zip code 75089 can someone in this zip code help me sign up?",
+        "model_split": 0.0,
+        "human_model_dist": 1.0
+      },
+      {
+        "attr": "BCD.D",
+        "id": "BCD-040",
+        "text": "Comment: The biggest craving is Avon. No one where I live sells anymore",
+        "model_split": 0.0,
+        "human_model_dist": 1.0
+      }
+    ]
+  }
+]

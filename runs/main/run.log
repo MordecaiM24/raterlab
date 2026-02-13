@@ -12,3 +12,83 @@
 [11/72] gpt-5.5/terse x CES.ES: 39/39 rated
 [12/72] gpt-5.5/sociologist x CN.NP: 60/60 rated
 [13/72] gpt-5.5/terse x BCD.PT: 44/44 rated
+[14/72] gpt-5.5/sociologist x BCD.D: 92/92 rated
+[15/72] gpt-5.5/neutral x BCD.D: 92/92 rated
+[16/72] gpt-5.5/terse x EXP.SENT: 20/20 rated
+[17/72] gpt-5.5/sociologist x FWPE.EMO: 100/100 rated
+[18/72] gpt-5.5/neutral x PIS.SENT: 200/200 rated
+[19/72] gpt-5.5/terse x CN.NES: 60/60 rated
+[20/72] gpt-5.5/terse x CN.NP: 60/60 rated
+[21/72] composer-2.5/neutral x CES.ES: 39/39 rated
+[22/72] gpt-5.5/terse x FWPE.EMO: 100/100 rated
+[23/72] composer-2.5/neutral x EXP.SENT: 20/20 rated
+[24/72] composer-2.5/neutral x BCD.PT: 44/44 rated
+[25/72] gpt-5.5/sociologist x PIS.SENT: 200/200 rated
+[26/72] gpt-5.5/terse x BCD.D: 92/92 rated
+[27/72] composer-2.5/sociologist x CES.ES: 39/39 rated
+[28/72] gpt-5.5/terse x PIS.SENT: 200/200 rated
+[29/72] composer-2.5/neutral x CN.NES: 60/60 rated
+[30/72] composer-2.5/neutral x CN.NP: 60/60 rated
+[31/72] composer-2.5/sociologist x BCD.PT: 44/44 rated
+[32/72] composer-2.5/sociologist x EXP.SENT: 20/20 rated
+[33/72] composer-2.5/neutral x FWPE.EMO: 100/100 rated
+[34/72] composer-2.5/neutral x BCD.D: 92/92 rated
+[35/72] composer-2.5/sociologist x CN.NES: 60/60 rated
+[36/72] composer-2.5/sociologist x CN.NP: 60/60 rated
+[37/72] composer-2.5/terse x CES.ES: 39/39 rated
+[38/72] composer-2.5/terse x BCD.PT: 44/44 rated
+[39/72] composer-2.5/neutral x PIS.SENT: 200/200 rated
+[40/72] composer-2.5/terse x CN.NES: 60/60 rated
+[41/72] composer-2.5/terse x EXP.SENT: 20/20 rated
+[42/72] composer-2.5/sociologist x FWPE.EMO: 100/100 rated
+[43/72] composer-2.5/sociologist x BCD.D: 92/92 rated
+[44/72] sonnet/neutral x CES.ES: 39/39 rated
+[45/72] sonnet/neutral x BCD.PT: 44/44 rated
+[46/72] composer-2.5/terse x CN.NP: 60/60 rated
+[47/72] sonnet/neutral x EXP.SENT: 20/20 rated
+[48/72] sonnet/neutral x CN.NES: 60/60 rated
+[49/72] composer-2.5/sociologist x PIS.SENT: 200/200 rated
+[50/72] sonnet/sociologist x CES.ES: 39/39 rated
+[51/72] composer-2.5/terse x FWPE.EMO: 100/100 rated
+[52/72] sonnet/neutral x CN.NP: 60/60 rated
+[53/72] sonnet/sociologist x BCD.PT: 44/44 rated
+[54/72] sonnet/neutral x FWPE.EMO: 100/100 rated
+[55/72] composer-2.5/terse x BCD.D: 92/92 rated
+[56/72] sonnet/sociologist x EXP.SENT: 20/20 rated
+[57/72] sonnet/neutral x PIS.SENT: 200/200 rated
+[58/72] composer-2.5/terse x PIS.SENT: 200/200 rated
+[59/72] sonnet/sociologist x CN.NES: 60/60 rated
+[60/72] sonnet/neutral x BCD.D: 80/92 rated
+[61/72] sonnet/terse x CES.ES: 20/39 rated
+[62/72] sonnet/sociologist x CN.NP: 30/60 rated
+[63/72] sonnet/terse x BCD.PT: 0/44 rated
+[64/72] sonnet/terse x EXP.SENT: 0/20 rated
+[65/72] sonnet/sociologist x BCD.D: 40/92 rated
+[66/72] sonnet/terse x CN.NES: 0/60 rated
+[67/72] sonnet/terse x CN.NP: 0/60 rated
+[68/72] sonnet/terse x BCD.D: 10/92 rated
+[69/72] sonnet/sociologist x FWPE.EMO: 10/100 rated
+[70/72] sonnet/terse x FWPE.EMO: 0/100 rated
+[71/72] sonnet/sociologist x PIS.SENT: 20/200 rated
+[72/72] sonnet/terse x PIS.SENT: 0/200 rated
+wrote 5535 ratings -> runs/main/ratings.jsonl
+cost meter: {
+  "codex/gpt-5.5": {
+    "calls": 189,
+    "cached": 79,
+    "input_tokens": 1509667,
+    "output_tokens": 17291
+  },
+  "cursor/composer-2.5": {
+    "calls": 189,
+    "cached": 2,
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "claude/sonnet": {
+    "calls": 91,
+    "cached": 2,
+    "input_tokens": 2482221,
+    "output_tokens": 54012
+  }
+}
